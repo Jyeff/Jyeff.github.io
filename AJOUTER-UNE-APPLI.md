@@ -8,7 +8,7 @@ Page d'accueil : https://jyeff.github.io/
 4. Dans la copie, changez :
    - `href="..."` : l'adresse de la nouvelle appli ;
    - `--couleur` et `--pastel` : la couleur du bord et du rond (ex. `#1e88e5` et `#e3f2fd` pour du bleu) ;
-   - l'emoji dans `<span class="icone">` (ex. 🔢, 📖, 🕒) ;
+   - l'image dans `<span class="icone">` : soit un emoji (ex. 🔢, 📖, 🕒) à la place de la balise `<img …>`, soit une image déposée dans le dossier `images` du dépôt (`<img src="images/nom.png" alt="">`) ;
    - le nom dans `<span class="nom">` ;
    - la petite phrase dans `<span class="quoi">`.
 5. Cliquez sur **Commit changes…** puis encore sur **Commit changes**.
