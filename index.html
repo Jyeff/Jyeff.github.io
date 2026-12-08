@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Les applis de la classe</title>
+<style>
+  :root {
+    --fond: #fff8ec;
+    --texte: #2b2b3a;
+    --carte: #ffffff;
+    --ombre: 0 6px 0 rgba(0,0,0,.08), 0 10px 24px rgba(0,0,0,.08);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "Andika", "Comic Neue", "Chalkboard SE", "Trebuchet MS", system-ui, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    min-height: 100vh;
+    padding: max(20px, env(safe-area-inset-top)) 20px 40px;
+    -webkit-text-size-adjust: 100%;
+  }
+  header { text-align: center; margin: 10px auto 28px; max-width: 900px; }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 8px; }
+  h1 .soleil { display: inline-block; }
+  header p { font-size: clamp(1.15rem, 3vw, 1.5rem); margin: 0; }
+  main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  a.appli {
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    gap: 10px;
+    padding: 26px 20px 24px;
+    background: var(--carte);
+    border-radius: 28px;
+    border: 4px solid var(--couleur, #4caf50);
+    box-shadow: var(--ombre);
+    color: inherit; text-decoration: none;
+    min-height: 220px;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform .12s ease;
+  }
+  a.appli:hover, a.appli:focus-visible { transform: translateY(-3px); }
+  a.appli:active { transform: scale(.97); }
+  a.appli:focus-visible { outline: 4px dashed var(--couleur, #4caf50); outline-offset: 4px; }
+  .icone {
+    font-size: 4.2rem; line-height: 1;
+    width: 110px; height: 110px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--pastel, #e8f5e9);
+  }
+  .nom { font-size: 1.7rem; font-weight: bold; }
+  .quoi { font-size: 1.2rem; line-height: 1.35; }
+  footer { text-align: center; margin-top: 40px; font-size: 1rem; opacity: .7; }
+</style>
+</head>
+<body>
+  <header>
+    <h1><span class="soleil" aria-hidden="true">☀️</span> Les applis de la classe</h1>
+    <p>Touche une appli pour commencer !</p>
+  </header>
+
+  <main>
+    <!--
+      ===== POUR AJOUTER UNE APPLI =====
+      Copier tout le bloc <a ...> ... </a> ci-dessous, le coller juste après,
+      puis changer : l'adresse (href), les couleurs, l'emoji, le nom et la phrase.
+    -->
+    <a class="appli" href="https://jyeff.github.io/joubank-suisse/" style="--couleur:#e53935; --pastel:#ffebee;">
+      <span class="icone" aria-hidden="true">🪙</span>
+      <span class="nom">JouBank Suisse</span>
+      <span class="quoi">Jouer avec les francs : pièces et billets</span>
+    </a>
+    <!-- ===== FIN DES APPLIS ===== -->
+  </main>
+
+  <footer>Bon travail ! 🌈</footer>
+</body>
+</html>
